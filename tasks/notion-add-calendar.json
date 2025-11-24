@@ -1,0 +1,9 @@
+{
+  "id": "notion-add-calendar-view",
+  "app": "Notion",
+  "goal": "Add a calendar view to a database",
+  "context": {
+    "description": "Demonstrates creating a calendar view for a Notion database with date properties",
+    "extraStep": "Capture the calendar view after it's configured"
+  }
+}

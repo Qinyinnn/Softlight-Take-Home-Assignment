@@ -1,0 +1,9 @@
+{
+  "id": "notion-create-page-with-content",
+  "app": "Notion",
+  "goal": "Create a new page and add rich content",
+  "context": {
+    "description": "Demonstrates creating a Notion page with text, headings, and formatting",
+    "extraStep": "Capture the page after adding multiple content blocks"
+  }
+}

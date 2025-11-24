@@ -1,0 +1,9 @@
+{
+  "id": "notion-create-database",
+  "app": "Notion",
+  "goal": "Create a new database",
+  "context": {
+    "description": "Demonstrates creating a Notion database end-to-end",
+    "extraStep": "Capture the database after adding a few columns"
+  }
+}

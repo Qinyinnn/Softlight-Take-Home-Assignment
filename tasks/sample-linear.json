@@ -1,0 +1,9 @@
+{
+  "id": "linear-create-project",
+  "app": "Linear",
+  "goal": "Create a new project",
+  "context": {
+    "description": "Demonstrates creating a Linear project end-to-end",
+    "extraStep": "Capture the success toast after submitting the form"
+  }
+}

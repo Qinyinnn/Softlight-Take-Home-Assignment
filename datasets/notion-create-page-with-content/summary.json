@@ -1,0 +1,81 @@
+{
+  "task": {
+    "id": "notion-create-page-with-content",
+    "app": "Notion",
+    "goal": "Create a new page and add rich content",
+    "context": {
+      "description": "Demonstrates creating a Notion page with text, headings, and formatting",
+      "extraStep": "Capture the page after adding multiple content blocks"
+    }
+  },
+  "steps": [
+    {
+      "id": "2eb6bee6-53a5-4ca5-87c5-e08618c98b0d",
+      "description": "Open Notion and authenticate if needed",
+      "requiresCapture": true
+    },
+    {
+      "id": "f8da4bcf-cc95-4317-b161-a29c06745b03",
+      "description": "Navigate toward the area related to: Create a new page and add rich content",
+      "requiresCapture": true
+    },
+    {
+      "id": "4c534285-f08d-48d2-9889-a5ee10da586e",
+      "description": "Perform the key interaction (click, fill, drag, etc.)",
+      "requiresCapture": true
+    },
+    {
+      "id": "5e580d3e-fa6f-43c2-a846-0219101d072a",
+      "description": "Validate the result and capture success state",
+      "requiresCapture": true
+    },
+    {
+      "id": "8247f053-ec29-4c57-820d-c27de157b326",
+      "description": "Capture the page after adding multiple content blocks",
+      "requiresCapture": true
+    }
+  ],
+  "captures": [
+    {
+      "taskId": "notion-create-page-with-content",
+      "stepId": "2eb6bee6-53a5-4ca5-87c5-e08618c98b0d",
+      "label": "Open Notion and authenticate if needed",
+      "path": "/Users/liuqinyin/Desktop/job/Softlight_Assignment/datasets/notion-create-page-with-content/2eb6bee6-53a5-4ca5-87c5-e08618c98b0d-open-notion-and-authenticate-if-needed-2025-11-24T20-35-25-421Z.png",
+      "timestamp": "2025-11-24T20:35:25.502Z",
+      "url": "https://www.notion.so/2b59e010d70280da8ff1e2427cdbe4bd?v=2b59e010d70280bf96ec000c48a2e5d1"
+    },
+    {
+      "taskId": "notion-create-page-with-content",
+      "stepId": "f8da4bcf-cc95-4317-b161-a29c06745b03",
+      "label": "Navigate toward the area related to: Create a new page and add rich content",
+      "path": "/Users/liuqinyin/Desktop/job/Softlight_Assignment/datasets/notion-create-page-with-content/f8da4bcf-cc95-4317-b161-a29c06745b03-navigate-toward-the-area-related-to-crea-2025-11-24T20-35-27-662Z.png",
+      "timestamp": "2025-11-24T20:35:27.731Z",
+      "url": "https://www.notion.so/2b59e010d70280da8ff1e2427cdbe4bd?v=2b59e010d70280bf96ec000c48a2e5d1"
+    },
+    {
+      "taskId": "notion-create-page-with-content",
+      "stepId": "4c534285-f08d-48d2-9889-a5ee10da586e",
+      "label": "Perform the key interaction (click, fill, drag, etc.)",
+      "path": "/Users/liuqinyin/Desktop/job/Softlight_Assignment/datasets/notion-create-page-with-content/4c534285-f08d-48d2-9889-a5ee10da586e-perform-the-key-interaction-click-fill-d-2025-11-24T20-35-30-766Z.png",
+      "timestamp": "2025-11-24T20:35:30.833Z",
+      "url": "https://www.notion.so/2b59e010d70280da8ff1e2427cdbe4bd?v=2b59e010d70280bf96ec000c48a2e5d1"
+    },
+    {
+      "taskId": "notion-create-page-with-content",
+      "stepId": "5e580d3e-fa6f-43c2-a846-0219101d072a",
+      "label": "Validate the result and capture success state",
+      "path": "/Users/liuqinyin/Desktop/job/Softlight_Assignment/datasets/notion-create-page-with-content/5e580d3e-fa6f-43c2-a846-0219101d072a-validate-the-result-and-capture-success--2025-11-24T20-35-31-835Z.png",
+      "timestamp": "2025-11-24T20:35:31.899Z",
+      "url": "https://www.notion.so/2b59e010d70280da8ff1e2427cdbe4bd?v=2b59e010d70280bf96ec000c48a2e5d1"
+    },
+    {
+      "taskId": "notion-create-page-with-content",
+      "stepId": "8247f053-ec29-4c57-820d-c27de157b326",
+      "label": "Capture the page after adding multiple content blocks",
+      "path": "/Users/liuqinyin/Desktop/job/Softlight_Assignment/datasets/notion-create-page-with-content/8247f053-ec29-4c57-820d-c27de157b326-capture-the-page-after-adding-multiple-c-2025-11-24T20-35-32-901Z.png",
+      "timestamp": "2025-11-24T20:35:32.974Z",
+      "url": "https://www.notion.so/2b59e010d70280da8ff1e2427cdbe4bd?v=2b59e010d70280bf96ec000c48a2e5d1"
+    }
+  ],
+  "capturedAt": "2025-11-24T20:35:33.625Z"
+}

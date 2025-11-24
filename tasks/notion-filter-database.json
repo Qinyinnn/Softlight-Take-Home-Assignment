@@ -1,0 +1,9 @@
+{
+  "id": "notion-filter-database",
+  "app": "Notion",
+  "goal": "Add a filter to an existing database",
+  "context": {
+    "description": "Demonstrates applying filters to a Notion database view",
+    "extraStep": "Capture the filtered results after applying the filter"
+  }
+}
